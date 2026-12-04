@@ -162,7 +162,7 @@ async function cmdScout(args) {
       figures: { holders: [], mintAuthority: [], freezeAuthority: [], liquidity: [], poolConcentration: [], poolAge: [], marketCap: [], security: [] },
     });
     rows.push({
-      symbol: info?.symbol ?? c.poolName ?? c.address.slice(0, 6),
+      symbol: info?.symbol ?? (c.poolName ?? '').split(' / ')[0] ?? c.address.slice(0, 6),
       address: c.address,
       score: risk.score,
       band: risk.band,

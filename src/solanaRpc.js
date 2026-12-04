@@ -12,6 +12,7 @@ const B58 = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
 export function base58Encode(bytes) {
   let zeros = 0;
   while (zeros < bytes.length && bytes[zeros] === 0) zeros++;
+  if (zeros === bytes.length) return '1'.repeat(bytes.length);
   const digits = [0];
   for (let i = zeros; i < bytes.length; i++) {
     let carry = bytes[i];
