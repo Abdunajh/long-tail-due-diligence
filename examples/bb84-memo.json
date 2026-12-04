@@ -7,61 +7,61 @@
     "symbol": "BB84",
     "resolutionNote": "Address resolved directly; CoinGecko coin id \"bb84\" from GeckoTerminal token info."
   },
-  "generatedAt": "2026-12-04T12:27:51.198Z",
+  "generatedAt": "2026-12-04T12:30:38.406Z",
   "identity": {
     "figures": [
       {
         "label": "Price",
-        "value": 0.00021118,
-        "display": "$0.0002112",
+        "value": 0.00021383,
+        "display": "$0.0002138",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "market_data.current_price.usd"
         }
       },
       {
         "label": "Market cap",
-        "value": 179504,
-        "display": "$179.50K",
+        "value": 181752,
+        "display": "$181.75K",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "market_data.market_cap.usd"
         }
       },
       {
         "label": "24h volume",
-        "value": 64578,
-        "display": "$64.58K",
+        "value": 65700,
+        "display": "$65.70K",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "market_data.total_volume.usd"
         }
       },
       {
         "label": "Fully diluted valuation",
-        "value": 179504,
-        "display": "$179.50K",
+        "value": 181752,
+        "display": "$181.75K",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "market_data.fully_diluted_valuation.usd"
         }
       },
       {
         "label": "CoinGecko market-cap rank",
-        "value": 4624,
-        "display": "#4,624",
+        "value": 4605,
+        "display": "#4,605",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "market_data.market_cap_rank"
         }
       },
@@ -72,7 +72,7 @@
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "market_data.circulating_supply"
         }
       },
@@ -83,8 +83,8 @@
         "source": {
           "api": "Solana JSON-RPC (mainnet-beta)",
           "url": "https://api.mainnet-beta.solana.com (getAccountInfo BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq)",
-          "fetchedAt": "2026-12-04T12:27:49.971Z",
-          "field": "getAccountInfo mint account, supply field / 10^6 (slot 477373742)"
+          "fetchedAt": "2026-12-04T12:30:36.841Z",
+          "field": "getAccountInfo mint account, supply field / 10^6 (slot 477374514)"
         }
       }
     ],
@@ -2596,34 +2596,34 @@
         "p": 0.00021308046351638238
       },
       {
-        "t": 1796387200000,
-        "p": 0.00021116798717176169
+        "t": 1796387370000,
+        "p": 0.00021396030167226515
       }
     ],
-    "change7dPct": 81.6448280959738,
-    "change30dPct": -60.19789311173721,
+    "change7dPct": 84.04675224284408,
+    "change30dPct": -59.67158227408035,
     "min": 0.00006199465847522219,
     "max": 0.0005305447467004136,
     "figures": [
       {
         "label": "7-day price change",
-        "value": 81.6448280959738,
-        "display": "+81.6%",
+        "value": 84.04675224284408,
+        "display": "+84.0%",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T12:27:50.556Z",
+          "fetchedAt": "2026-12-04T12:30:37.718Z",
           "field": "prices[] (computed from series endpoints)"
         }
       },
       {
         "label": "30-day price change",
-        "value": -60.19789311173721,
-        "display": "-60.2%",
+        "value": -59.67158227408035,
+        "display": "-59.7%",
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T12:27:50.556Z",
+          "fetchedAt": "2026-12-04T12:30:37.718Z",
           "field": "prices[] (computed from series endpoints)"
         }
       },
@@ -2634,7 +2634,7 @@
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30",
-          "fetchedAt": "2026-12-04T12:27:50.556Z",
+          "fetchedAt": "2026-12-04T12:30:37.718Z",
           "field": "min/max of prices[]"
         }
       }
@@ -2644,34 +2644,34 @@
     "figures": [
       {
         "label": "Total pool reserves",
-        "value": 39261.3633,
-        "display": "$39.26K",
+        "value": 39602.25169999999,
+        "display": "$39.60K",
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-          "fetchedAt": "2026-12-04T12:27:49.160Z",
+          "fetchedAt": "2026-12-04T12:30:36.309Z",
           "field": "sum of data[].attributes.reserve_in_usd"
         }
       },
       {
         "label": "Largest pool share",
-        "value": 99.16965287855912,
+        "value": 99.17680034340069,
         "display": "99.2%",
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-          "fetchedAt": "2026-12-04T12:27:49.160Z",
+          "fetchedAt": "2026-12-04T12:30:36.309Z",
           "field": "max reserve_in_usd / total reserve_in_usd"
         }
       },
       {
         "label": "Oldest pool age",
-        "value": 26.853178101851853,
+        "value": 26.855112708333333,
         "display": "27d",
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-          "fetchedAt": "2026-12-04T12:27:49.160Z",
+          "fetchedAt": "2026-12-04T12:30:36.309Z",
           "field": "now − min(data[].attributes.pool_created_at)"
         }
       },
@@ -2682,7 +2682,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-          "fetchedAt": "2026-12-04T12:27:49.160Z",
+          "fetchedAt": "2026-12-04T12:30:36.309Z",
           "field": "data[] length (page 1)"
         }
       }
@@ -2692,13 +2692,13 @@
         "name": "BB84 / SOL",
         "address": "JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry",
         "dex": "raydium",
-        "reserveUsd": 38935.3577,
-        "volume24hUsd": 61918.2285401879,
-        "priceChange24hPct": 15.65,
+        "reserveUsd": 39276.2461,
+        "volume24hUsd": 61925.9109784228,
+        "priceChange24hPct": 16.95,
         "createdAt": "2026-11-07T15:59:16Z",
-        "tokenPriceUsd": 0.0002154914815,
-        "fdvUsd": 183166.919181711,
-        "marketCapUsd": 183166.919181711,
+        "tokenPriceUsd": 0.0002179039725,
+        "fdvUsd": 185217.527126617,
+        "marketCapUsd": 185217.527126617,
         "isBase": true
       },
       {
@@ -2738,7 +2738,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-          "fetchedAt": "2026-12-04T12:27:48.821Z",
+          "fetchedAt": "2026-12-04T12:30:35.849Z",
           "field": "data.attributes.holders.distribution_percentage.top_10"
         }
       },
@@ -2749,7 +2749,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-          "fetchedAt": "2026-12-04T12:27:48.821Z",
+          "fetchedAt": "2026-12-04T12:30:35.849Z",
           "field": "data.attributes.holders.count"
         }
       },
@@ -2760,7 +2760,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-          "fetchedAt": "2026-12-04T12:27:48.821Z",
+          "fetchedAt": "2026-12-04T12:30:35.849Z",
           "field": "data.attributes.holders.distribution_percentage"
         }
       }
@@ -2781,8 +2781,8 @@
         "source": {
           "api": "Solana JSON-RPC (mainnet-beta)",
           "url": "https://api.mainnet-beta.solana.com (getAccountInfo BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq)",
-          "fetchedAt": "2026-12-04T12:27:49.971Z",
-          "field": "getAccountInfo mint account bytes (0..36), slot 477373742"
+          "fetchedAt": "2026-12-04T12:30:36.841Z",
+          "field": "getAccountInfo mint account bytes (0..36), slot 477374514"
         }
       },
       {
@@ -2792,7 +2792,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-          "fetchedAt": "2026-12-04T12:27:48.821Z",
+          "fetchedAt": "2026-12-04T12:30:35.849Z",
           "field": "data.attributes.mint_authority"
         }
       }
@@ -2805,8 +2805,8 @@
         "source": {
           "api": "Solana JSON-RPC (mainnet-beta)",
           "url": "https://api.mainnet-beta.solana.com (getAccountInfo BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq)",
-          "fetchedAt": "2026-12-04T12:27:49.971Z",
-          "field": "getAccountInfo mint account bytes (46..82), slot 477373742"
+          "fetchedAt": "2026-12-04T12:30:36.841Z",
+          "field": "getAccountInfo mint account bytes (46..82), slot 477374514"
         }
       },
       {
@@ -2816,7 +2816,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-          "fetchedAt": "2026-12-04T12:27:48.821Z",
+          "fetchedAt": "2026-12-04T12:30:35.849Z",
           "field": "data.attributes.freeze_authority"
         }
       }
@@ -2831,7 +2831,7 @@
         "source": {
           "api": "CoinGecko API v3",
           "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-          "fetchedAt": "2026-12-04T12:27:50.357Z",
+          "fetchedAt": "2026-12-04T12:30:37.476Z",
           "field": "public_notice"
         }
       },
@@ -2842,7 +2842,7 @@
         "source": {
           "api": "GeckoTerminal API v2 (CoinGecko onchain)",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-          "fetchedAt": "2026-12-04T12:27:48.821Z",
+          "fetchedAt": "2026-12-04T12:30:35.849Z",
           "field": "data.attributes.gt_score"
         }
       }
@@ -2867,7 +2867,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-              "fetchedAt": "2026-12-04T12:27:48.821Z",
+              "fetchedAt": "2026-12-04T12:30:35.849Z",
               "field": "data.attributes.holders.distribution_percentage.top_10"
             }
           },
@@ -2878,7 +2878,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-              "fetchedAt": "2026-12-04T12:27:48.821Z",
+              "fetchedAt": "2026-12-04T12:30:35.849Z",
               "field": "data.attributes.holders.count"
             }
           },
@@ -2889,7 +2889,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-              "fetchedAt": "2026-12-04T12:27:48.821Z",
+              "fetchedAt": "2026-12-04T12:30:35.849Z",
               "field": "data.attributes.holders.distribution_percentage"
             }
           }
@@ -2908,8 +2908,8 @@
             "source": {
               "api": "Solana JSON-RPC (mainnet-beta)",
               "url": "https://api.mainnet-beta.solana.com (getAccountInfo BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq)",
-              "fetchedAt": "2026-12-04T12:27:49.971Z",
-              "field": "getAccountInfo mint account bytes (0..36), slot 477373742"
+              "fetchedAt": "2026-12-04T12:30:36.841Z",
+              "field": "getAccountInfo mint account bytes (0..36), slot 477374514"
             }
           },
           {
@@ -2919,7 +2919,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-              "fetchedAt": "2026-12-04T12:27:48.821Z",
+              "fetchedAt": "2026-12-04T12:30:35.849Z",
               "field": "data.attributes.mint_authority"
             }
           }
@@ -2938,8 +2938,8 @@
             "source": {
               "api": "Solana JSON-RPC (mainnet-beta)",
               "url": "https://api.mainnet-beta.solana.com (getAccountInfo BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq)",
-              "fetchedAt": "2026-12-04T12:27:49.971Z",
-              "field": "getAccountInfo mint account bytes (46..82), slot 477373742"
+              "fetchedAt": "2026-12-04T12:30:36.841Z",
+              "field": "getAccountInfo mint account bytes (46..82), slot 477374514"
             }
           },
           {
@@ -2949,7 +2949,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-              "fetchedAt": "2026-12-04T12:27:48.821Z",
+              "fetchedAt": "2026-12-04T12:30:35.849Z",
               "field": "data.attributes.freeze_authority"
             }
           }
@@ -2959,38 +2959,38 @@
         "name": "Liquidity depth",
         "weight": 20,
         "score": 80,
-        "reason": "Combined pool reserves are $39,261. Very thin: modest sells can crash the price and exits may be impossible at quoted prices.",
+        "reason": "Combined pool reserves are $39,602. Very thin: modest sells can crash the price and exits may be impossible at quoted prices.",
         "figures": [
           {
             "label": "Total pool reserves",
-            "value": 39261.3633,
-            "display": "$39.26K",
+            "value": 39602.25169999999,
+            "display": "$39.60K",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "sum of data[].attributes.reserve_in_usd"
             }
           },
           {
             "label": "Largest pool share",
-            "value": 99.16965287855912,
+            "value": 99.17680034340069,
             "display": "99.2%",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "max reserve_in_usd / total reserve_in_usd"
             }
           },
           {
             "label": "Oldest pool age",
-            "value": 26.853178101851853,
+            "value": 26.855112708333333,
             "display": "27d",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "now − min(data[].attributes.pool_created_at)"
             }
           },
@@ -3001,7 +3001,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "data[] length (page 1)"
             }
           }
@@ -3015,34 +3015,34 @@
         "figures": [
           {
             "label": "Total pool reserves",
-            "value": 39261.3633,
-            "display": "$39.26K",
+            "value": 39602.25169999999,
+            "display": "$39.60K",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "sum of data[].attributes.reserve_in_usd"
             }
           },
           {
             "label": "Largest pool share",
-            "value": 99.16965287855912,
+            "value": 99.17680034340069,
             "display": "99.2%",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "max reserve_in_usd / total reserve_in_usd"
             }
           },
           {
             "label": "Oldest pool age",
-            "value": 26.853178101851853,
+            "value": 26.855112708333333,
             "display": "27d",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "now − min(data[].attributes.pool_created_at)"
             }
           },
@@ -3053,7 +3053,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "data[] length (page 1)"
             }
           }
@@ -3067,34 +3067,34 @@
         "figures": [
           {
             "label": "Total pool reserves",
-            "value": 39261.3633,
-            "display": "$39.26K",
+            "value": 39602.25169999999,
+            "display": "$39.60K",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "sum of data[].attributes.reserve_in_usd"
             }
           },
           {
             "label": "Largest pool share",
-            "value": 99.16965287855912,
+            "value": 99.17680034340069,
             "display": "99.2%",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "max reserve_in_usd / total reserve_in_usd"
             }
           },
           {
             "label": "Oldest pool age",
-            "value": 26.853178101851853,
+            "value": 26.855112708333333,
             "display": "27d",
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "now − min(data[].attributes.pool_created_at)"
             }
           },
@@ -3105,7 +3105,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-              "fetchedAt": "2026-12-04T12:27:49.160Z",
+              "fetchedAt": "2026-12-04T12:30:36.309Z",
               "field": "data[] length (page 1)"
             }
           }
@@ -3115,16 +3115,16 @@
         "name": "Market size",
         "weight": 10,
         "score": 70,
-        "reason": "Market cap is $179,504. Micro-cap: prices are easy to manipulate and coverage is minimal.",
+        "reason": "Market cap is $181,752. Micro-cap: prices are easy to manipulate and coverage is minimal.",
         "figures": [
           {
             "label": "Market cap",
-            "value": 179504,
-            "display": "$179.50K",
+            "value": 181752,
+            "display": "$181.75K",
             "source": {
               "api": "CoinGecko API v3",
               "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-              "fetchedAt": "2026-12-04T12:27:50.357Z",
+              "fetchedAt": "2026-12-04T12:30:37.476Z",
               "field": "market_data.market_cap.usd"
             }
           }
@@ -3143,7 +3143,7 @@
             "source": {
               "api": "CoinGecko API v3",
               "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-              "fetchedAt": "2026-12-04T12:27:50.357Z",
+              "fetchedAt": "2026-12-04T12:30:37.476Z",
               "field": "public_notice"
             }
           },
@@ -3154,7 +3154,7 @@
             "source": {
               "api": "GeckoTerminal API v2 (CoinGecko onchain)",
               "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-              "fetchedAt": "2026-12-04T12:27:48.821Z",
+              "fetchedAt": "2026-12-04T12:30:35.849Z",
               "field": "data.attributes.gt_score"
             }
           }
@@ -3171,80 +3171,80 @@
         "id": "kaspa",
         "symbol": "KAS",
         "name": "Kaspa",
-        "marketCapUsd": 679569757,
-        "priceUsd": 0.02440822,
+        "marketCapUsd": 681295476,
+        "priceUsd": 0.02446941,
         "rank": 81,
-        "change24hPct": 2.21992,
+        "change24hPct": 2.49497,
         "isSubject": false
       },
       {
         "id": "beldex",
         "symbol": "BDX",
         "name": "Beldex",
-        "marketCapUsd": 586191461,
-        "priceUsd": 0.074439,
+        "marketCapUsd": 584890201,
+        "priceUsd": 0.074298,
         "rank": 89,
-        "change24hPct": 11.80776,
+        "change24hPct": 12.23777,
         "isSubject": false
       },
       {
         "id": "backpack",
         "symbol": "BP",
         "name": "Backpack",
-        "marketCapUsd": 172892874,
-        "priceUsd": 0.691614,
+        "marketCapUsd": 172913973,
+        "priceUsd": 0.69166,
         "rank": 166,
-        "change24hPct": -0.17643,
+        "change24hPct": -0.17189,
         "isSubject": false
       },
       {
         "id": "trust-wallet-token",
         "symbol": "TWT",
         "name": "Trust Wallet",
-        "marketCapUsd": 113285228,
-        "priceUsd": 0.271877,
+        "marketCapUsd": 113644899,
+        "priceUsd": 0.272759,
         "rank": 215,
-        "change24hPct": -1.44945,
+        "change24hPct": -0.85563,
         "isSubject": false
       },
       {
         "id": "safepal",
         "symbol": "SFP",
         "name": "SafePal",
-        "marketCapUsd": 77313158,
-        "priceUsd": 0.154625,
-        "rank": 276,
-        "change24hPct": 2.79402,
+        "marketCapUsd": 77527613,
+        "priceUsd": 0.155055,
+        "rank": 275,
+        "change24hPct": 3.22936,
         "isSubject": false
       },
       {
         "id": "numa-x",
         "symbol": "CRX",
         "name": "NUMA-X",
-        "marketCapUsd": 65345200,
-        "priceUsd": 0.065335,
+        "marketCapUsd": 65192939,
+        "priceUsd": 0.065193,
         "rank": 320,
-        "change24hPct": -4.18251,
+        "change24hPct": -4.85273,
         "isSubject": false
       },
       {
         "id": "safe",
         "symbol": "SAFE",
         "name": "Safe",
-        "marketCapUsd": 60667065,
-        "priceUsd": 0.075975,
+        "marketCapUsd": 60759993,
+        "priceUsd": 0.076108,
         "rank": 336,
-        "change24hPct": 3.06591,
+        "change24hPct": 3.07277,
         "isSubject": false
       },
       {
         "id": "unitywallet-token",
         "symbol": "UNT",
         "name": "UnityWallet Token",
-        "marketCapUsd": 43493686,
-        "priceUsd": 0.066057,
+        "marketCapUsd": 43570875,
+        "priceUsd": 0.06618,
         "rank": 415,
-        "change24hPct": 2.47341,
+        "change24hPct": 3.5481,
         "isSubject": false
       },
       {
@@ -3253,7 +3253,7 @@
         "name": "EXOD",
         "marketCapUsd": 36369000,
         "priceUsd": 3.48,
-        "rank": 474,
+        "rank": 475,
         "change24hPct": 0.07028,
         "isSubject": false
       },
@@ -3261,70 +3261,80 @@
         "id": "noxo",
         "symbol": "NOXO",
         "name": "NOXO",
-        "marketCapUsd": 35647158,
-        "priceUsd": 0.213881,
-        "rank": 484,
-        "change24hPct": -11.0941,
+        "marketCapUsd": 35465719,
+        "priceUsd": 0.212794,
+        "rank": 486,
+        "change24hPct": -11.52462,
         "isSubject": false
+      },
+      {
+        "id": "bb84",
+        "symbol": "BB84",
+        "name": "BB84",
+        "marketCapUsd": 181752,
+        "priceUsd": 0.00021383,
+        "rank": 4605,
+        "change24hPct": 14.42107,
+        "isSubject": true
       }
     ],
-    "peerMedianMcapUsd": 77313158,
-    "subjectVsMedian": 0.0023217781376877657,
+    "peerMedianMcapUsd": 77527613,
+    "subjectVsMedian": 0.0023443518117860795,
     "source": {
       "api": "CoinGecko API v3",
       "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=wallets&order=market_cap_desc&per_page=10&page=1&price_change_percentage=24h,7d",
-      "fetchedAt": "2026-12-04T12:27:51.197Z"
+      "fetchedAt": "2026-12-04T12:30:38.406Z"
     }
   },
   "sources": [
     {
       "api": "GeckoTerminal API v2 (CoinGecko onchain)",
       "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/info",
-      "fetchedAt": "2026-12-04T12:27:48.821Z",
+      "fetchedAt": "2026-12-04T12:30:35.849Z",
       "usedFor": "Holder distribution, authorities, GT score, token identity"
     },
     {
       "api": "GeckoTerminal API v2 (CoinGecko onchain)",
       "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq/pools?page=1",
-      "fetchedAt": "2026-12-04T12:27:49.160Z",
+      "fetchedAt": "2026-12-04T12:30:36.309Z",
       "usedFor": "Pools, reserves, pool ages, volumes"
     },
     {
       "api": "Solana JSON-RPC (mainnet-beta)",
       "url": "https://api.mainnet-beta.solana.com (getAccountInfo BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq)",
-      "fetchedAt": "2026-12-04T12:27:49.971Z",
+      "fetchedAt": "2026-12-04T12:30:36.841Z",
       "usedFor": "Mint/freeze authority verified directly from Solana chain state"
     },
     {
       "api": "CoinGecko API v3",
       "url": "https://api.coingecko.com/api/v3/coins/bb84?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false",
-      "fetchedAt": "2026-12-04T12:27:50.357Z",
+      "fetchedAt": "2026-12-04T12:30:37.476Z",
       "usedFor": "Identity, categories, market data, public notices"
     },
     {
       "api": "CoinGecko API v3",
       "url": "https://api.coingecko.com/api/v3/coins/bb84/market_chart?vs_currency=usd&days=30",
-      "fetchedAt": "2026-12-04T12:27:50.556Z",
+      "fetchedAt": "2026-12-04T12:30:37.718Z",
       "usedFor": "30-day price history"
     },
     {
       "api": "CoinGecko API v3",
       "url": "https://api.coingecko.com/api/v3/coins/categories/list",
-      "fetchedAt": "2026-12-04T12:27:50.837Z",
+      "fetchedAt": "2026-12-04T12:30:37.968Z",
       "usedFor": "Category name → id mapping for comparables"
     },
     {
       "api": "CoinGecko API v3",
       "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=wallets&order=market_cap_desc&per_page=10&page=1&price_change_percentage=24h,7d",
-      "fetchedAt": "2026-12-04T12:27:51.197Z",
+      "fetchedAt": "2026-12-04T12:30:38.406Z",
       "usedFor": "Top \"Wallets\" peers by market cap"
     }
   ],
   "warnings": [],
   "metrics": {
-    "priceUsd": 0.00021118,
-    "marketCapUsd": 179504,
-    "totalReserveUsd": 39261.3633,
+    "priceUsd": 0.00021383,
+    "marketCapUsd": 181752,
+    "totalReserveUsd": 39602.25169999999,
     "top10Pct": 72.291,
     "holdersCount": 977,
     "mintAuthorityActive": false,

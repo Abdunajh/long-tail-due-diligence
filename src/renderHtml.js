@@ -1,6 +1,6 @@
 // Render the memo model as a self-contained HTML report.
 // Every figure shows its source line; the appendix lists every API call.
-import { fmtUsd, fmtPrice, fmtPct, fmtNum, fmtAgeDays, shortAddr } from './format.js';
+import { fmtUsd, fmtPrice, fmtPct, fmtNum, fmtAgeDays, fmtRatio, shortAddr } from './format.js';
 
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -87,7 +87,7 @@ export function renderHtml(memo) {
   const compSection = comp
     ? `<p class="muted">Category: <strong>${esc(comp.categoryName)}</strong> (CoinGecko category <code>${esc(comp.categoryId)}</code>). ${
         comp.subjectVsMedian !== null
-          ? `${esc(token.symbol)}'s market cap is <strong>${comp.subjectVsMedian.toFixed(2)}×</strong> the median of these peers (${fmtUsd(comp.peerMedianMcapUsd)}).`
+          ? `${esc(token.symbol)}'s market cap is <strong>${fmtRatio(comp.subjectVsMedian)}</strong> the median of these peers (${fmtUsd(comp.peerMedianMcapUsd)}).`
           : ''
       }</p>
       <table class="data-table">

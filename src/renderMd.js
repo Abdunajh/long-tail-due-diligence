@@ -1,6 +1,6 @@
 // Render the memo model as Markdown (same content as the HTML report,
 // for terminals, GitHub, and paste-into-anything workflows).
-import { fmtUsd, fmtPrice, fmtPct, fmtNum, fmtAgeDays, shortAddr } from './format.js';
+import { fmtUsd, fmtPrice, fmtPct, fmtNum, fmtAgeDays, fmtRatio, shortAddr } from './format.js';
 
 function figTable(figures) {
   if (!figures.length) return '_No data._\n';
@@ -76,7 +76,7 @@ export function renderMd(memo) {
     lines.push(
       `Category: **${comp.categoryName}** (\`${comp.categoryId}\`).` +
         (comp.subjectVsMedian !== null
-          ? ` ${token.symbol}'s market cap is **${comp.subjectVsMedian.toFixed(2)}×** the peer median (${fmtUsd(comp.peerMedianMcapUsd)}).`
+          ? ` ${token.symbol}'s market cap is **${fmtRatio(comp.subjectVsMedian)}** the peer median (${fmtUsd(comp.peerMedianMcapUsd)}).`
           : ''),
     );
     lines.push('');

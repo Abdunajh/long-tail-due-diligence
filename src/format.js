@@ -28,6 +28,13 @@ export function fmtPct(value, digits = 1) {
   return `${sign}${n.toFixed(digits)}%`;
 }
 
+export function fmtRatio(ratio) {
+  if (ratio === null || ratio === undefined || Number.isNaN(Number(ratio))) return 'n/a';
+  const n = Number(ratio);
+  if (n >= 0.1) return `${n.toFixed(2)}×`;
+  return `${(n * 100).toFixed(2)}% of`;
+}
+
 export function fmtNum(value) {
   if (value === null || value === undefined || Number.isNaN(Number(value))) return 'n/a';
   return Number(value).toLocaleString('en-US');

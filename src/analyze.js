@@ -353,6 +353,20 @@ export async function analyzeToken(input) {
         }));
         const peerCaps = peers.filter((p) => !p.isSubject && p.marketCapUsd !== null).map((p) => p.marketCapUsd).sort((a, b) => a - b);
         const median = peerCaps.length ? peerCaps[Math.floor(peerCaps.length / 2)] : null;
+        // If the subject sits below the category top-10, append its row so the
+        // comparison is visible instead of implied.
+        if (!peers.some((p) => p.isSubject) && marketCapUsd !== null) {
+          peers.push({
+            id: coingeckoId,
+            symbol,
+            name,
+            marketCapUsd,
+            priceUsd,
+            rank: num(md.market_cap_rank),
+            change24hPct: num(md.price_change_percentage_24h),
+            isSubject: true,
+          });
+        }
         comparables = {
           categoryName: chosenName,
           categoryId,
