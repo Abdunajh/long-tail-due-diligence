@@ -76,6 +76,14 @@ example), BONK (large memecoin — the memo surfaces CoinGecko's notice about
 the BonkDAO treasury drain), and JUP (established DeFi, with DEX-category
 comparables).
 
+## Screenshots
+
+![BB84 risk factors — per-factor scores with cited reasons](docs/screenshots/bb84-risk-factors.png)
+
+![BONK memo — Moderate verdict with security flags surfaced](docs/screenshots/bonk-verdict.png)
+
+![JUP memo — same-category comparables with peer-median context](docs/screenshots/jup-comparables.png)
+
 ## How CoinGecko API is used
 
 CoinGecko data drives the product — market identity, price history, category
@@ -139,7 +147,8 @@ than alarming, while >70% (BB84: 72.3%) scores 95.
 
 ## Built during the hackathon
 
-This codebase was written fresh for the Long Tail hackathon (4–13 Dec 2026).
+This codebase was written fresh for the Long Tail hackathon — built on
+4 December 2026, inside the hackathon window (1–15 December 2026).
 It is a new project, not a resubmission: the data pipeline, risk engine,
 report renderers, watchlist and scout were all built during the hackathon
 window. Prior experience with token-ranking dashboards informed the design
